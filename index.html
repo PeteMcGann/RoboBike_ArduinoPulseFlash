@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>RoboBike Coin Reader — Flasher</title>
+  <script type="module"
+    src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 600px;
+           margin: 4em auto; padding: 0 1em; color: #222; }
+    h1 { font-size: 1.5em; }
+    ol  { line-height: 1.7; }
+    esp-web-install-button { display: block; margin-top: 1.5em; }
+    button { padding: 0.7em 1.4em; font-size: 1em; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h1>RoboBike Coin Reader — Firmware Flasher</h1>
+  <p>One-click flasher for the Arduino Nano ESP32 coin-pulse reader.</p>
+
+  <h3>How to use</h3>
+  <ol>
+    <li>Plug the Nano ESP32 into this computer via USB-C.</li>
+    <li>Click <b>Connect &amp; Flash</b> below.</li>
+    <li>In the popup, pick the board's serial port.</li>
+    <li>Click <b>Install</b>. When it's done, the board reboots and starts running.</li>
+  </ol>
+
+  <esp-web-install-button manifest="manifest.json">
+    <button slot="activate">Connect &amp; Flash</button>
+    <span slot="unsupported">Your browser doesn't support WebSerial — use Chrome, Edge or Opera on a desktop.</span>
+    <span slot="not-allowed">This page must be served over HTTPS. Open via the GitHub Pages URL, not a local file.</span>
+  </esp-web-install-button>
+</body>
+</html>
