@@ -1,0 +1,25 @@
+# --- Arduino / ESP32 build output ---
+# The released firmware binaries (bootloader.bin, partitions.bin,
+# boot_app0.bin, firmware.bin) live in the repo root and ARE tracked —
+# they are the payload served to the browser flasher. Only the raw
+# compiler output directory and intermediate artifacts are ignored here.
+build/
+*.elf
+*.map
+*.o
+*.a
+*.d
+*.lst
+
+# --- Editors / IDEs ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS cruft ---
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
